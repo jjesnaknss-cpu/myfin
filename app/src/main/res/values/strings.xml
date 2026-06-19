@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MyFin</string>
+    <string name="title_activity_main">MyFin</string>
+    <string name="package_name">com.youssef.myfin</string>
+    <string name="custom_url_scheme">com.youssef.myfin</string>
+</resources>
